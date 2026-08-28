@@ -55,7 +55,7 @@ An interactive **Power BI sales dashboard** created to analyze sales performance
 - KPI analysis
 - Business recommendations
 
-🔗 [View Cookie Sales Dashboard]https://github.com/PrettyChi246/cookies-sales-dashboard
+🔗 [View Cookie Sales Dashboard] https://github.com/PrettyChi246/cookies-sales-dashboard
 
 ---
 
