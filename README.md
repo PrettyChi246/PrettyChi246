@@ -40,7 +40,7 @@ My healthcare background gives me a unique perspective when working with **healt
 
 ## 🚀 Featured Project
 
-### 🍪 Cookie Sales Dashboard
+### 🍪 Cookie Sales Dashboard  
 
 An interactive **Power BI sales dashboard** created to analyze sales performance and generate actionable business insights.
 
@@ -55,7 +55,7 @@ An interactive **Power BI sales dashboard** created to analyze sales performance
 - KPI analysis
 - Business recommendations
 
-🔗 [View Cookie Sales Dashboard]
+🔗 [View Cookie Sales Dashboard]https://github.com/PrettyChi246/cookies-sales-dashboard
 
 ---
 
