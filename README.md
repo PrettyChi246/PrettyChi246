@@ -90,7 +90,7 @@ My goal is to combine my **healthcare expertise and data analytics skills** to s
 ## 🤝 Let's Connect
 
 I'm open to connecting with professionals, fellow analysts, mentors, and organizations interested in **Data Analytics, Healthcare Analytics, Business Intelligence, and Technology**.
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/chidinma-chiidi-obiesi-b50171368/)
+[![LinkedIn] https://www.linkedin.com/in/chidinma-chidi-obiesi-b50171368
 
 
 ---
