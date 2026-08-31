@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Chidinma
 
-### Healthcare Data Analyst | Medical Laboratory Scientist | Data Analytics Enthusiast
+### Healthcare Data Analyst | Medical Laboratory Scientist | Data Analytics Enthusiast | Excel | SQL | Power-BI
 
 ---
 
